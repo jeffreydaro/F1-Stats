@@ -114,9 +114,9 @@
     .nav-item.active .nav-badge { background: #fde8eb; color: #e8002d; }
 
     /* ── Main content ── */
-    #main { }
+    #main { display: flex; flex-direction: column; align-items: center; }
 
-    .page { display: none; padding: 28px 28px 48px; max-width: 900px; }
+    .page { display: none; padding: 28px 28px 48px; max-width: 900px; width: 100%; }
     .page.active { display: block; }
 
     /* ── Page header ── */
@@ -394,6 +394,175 @@
       .two-col, .three-col { grid-template-columns: 1fr; }
       .record-hero { flex-direction: column; gap: 12px; }
       .weather-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    /* ── Tablet (iPad) ── */
+    @media (min-width: 701px) and (max-width: 1200px) {
+      /* Nav */
+      .topnav-header { padding: 14px 24px 12px; }
+      .topnav-circuit { font-size: 20px; }
+      .topnav-round { font-size: 13px; }
+      .nav-item { font-size: 16px; padding: 14px 16px; }
+      .nav-badge { font-size: 11px; padding: 3px 8px; }
+
+      /* Page */
+      .page { padding: 28px 24px 56px; }
+      .page-title { font-size: 38px; }
+      .page-subtitle { font-size: 15px; }
+
+      /* Record hero */
+      .record-time { font-size: 44px; }
+      .record-driver { font-size: 26px; }
+      .record-detail { font-size: 15px; }
+      .record-label { font-size: 12px; }
+      .record-hero { padding: 24px 28px; gap: 28px; }
+
+      /* Cards */
+      .card { padding: 20px 22px; }
+      .card-title { font-size: 12px; margin-bottom: 16px; }
+
+      /* Podium rows */
+      .podium-driver { font-size: 19px; }
+      .podium-team { font-size: 13px; }
+      .podium-time { font-size: 14px; }
+      .podium-pos { font-size: 20px; }
+      .podium-team-dot { width: 10px; height: 10px; }
+      .podium-row { padding: 13px 0; gap: 14px; }
+
+      /* Events */
+      .event-row { font-size: 16px; padding: 13px 0; gap: 14px; }
+      .event-year { font-size: 13px; min-width: 44px; }
+      .event-tag { font-size: 12px; padding: 3px 9px; }
+
+      /* Weather */
+      .weather-val { font-size: 19px; }
+      .weather-lbl { font-size: 13px; }
+      .weather-icon { font-size: 26px; }
+
+      /* Tyres */
+      .tyre-pill { font-size: 15px; padding: 7px 14px 7px 10px; }
+      .tyre-circle { width: 26px; height: 26px; font-size: 12px; }
+      .tyre-laps { font-size: 13px; }
+
+      /* Track */
+      .turn-table { font-size: 15px; }
+      .turn-table th { font-size: 12px; padding-bottom: 10px; }
+      .turn-table td { padding: 12px 12px 12px 0; }
+      .turn-num { font-size: 14px; }
+      .turn-name { font-size: 16px; }
+      .tag-drs, .tag-ovt, .tag-brk, .tag-tech, .tag-flat { font-size: 12px; padding: 2px 8px; }
+      .incident-badge { font-size: 13px; }
+      .tyre-char-body { font-size: 15px; }
+      .tyre-char-name { font-size: 16px; }
+      .deg-bar-label { font-size: 13px; }
+
+      /* Two-col stays two-col on iPad landscape, stacks on portrait handled below */
+    }
+
+    /* ── Dashboard (guide page) ── */
+    .dash-header { margin-bottom:16px; }
+    .spoiler-banner { display:flex; align-items:center; justify-content:space-between; gap:12px; background:#1a1a1a; border-radius:8px; padding:14px 20px; margin-bottom:14px; flex-wrap:wrap; }
+    .spoiler-banner-left { display:flex; align-items:center; gap:12px; }
+    .spoiler-shield { font-size:20px; flex-shrink:0; }
+    .spoiler-title { font-family:'Barlow Condensed',sans-serif; font-size:16px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:#fff; }
+    .spoiler-desc { font-size:12px; color:#aaa; margin-top:2px; font-family:'DM Mono',monospace; }
+    .spoiler-status { font-size:11px; font-weight:600; padding:5px 12px; border-radius:20px; background:#2e7d32; color:#fff; letter-spacing:0.04em; font-family:'DM Mono',monospace; white-space:nowrap; }
+    .dash-title { font-family:'Barlow Condensed',sans-serif; font-size:22px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#1a1a1a; margin-bottom:4px; }
+    .dash-subtitle { font-size:12px; color:#888; font-family:'DM Mono',monospace; margin-bottom:16px; }
+    .sess-bar { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:16px; }
+    .sess-btn { display:flex; align-items:center; gap:6px; padding:7px 14px; border-radius:20px; font-size:12px; font-weight:600; letter-spacing:0.05em; text-transform:uppercase; cursor:pointer; border:1.5px solid #d0ccc8; background:#fff; color:#888; transition:all 0.15s; font-family:'Barlow Condensed',sans-serif; }
+    .sess-btn:hover { border-color:#888; color:#1a1a1a; }
+    .sess-btn.s-active { background:#1a1a1a; border-color:#1a1a1a; color:#fff; }
+    .sess-btn.s-sprint.s-active { background:#f5a623; border-color:#f5a623; color:#fff; }
+    .sess-btn.s-unlocked .sess-lock { display:none; }
+    .sess-btn.s-unlocked .sess-tick { display:inline-block; }
+    .sess-btn.s-locked .sess-lock { display:inline-block; }
+    .sess-btn.s-locked .sess-tick { display:none; }
+    .sess-tick { width:7px; height:7px; border-radius:50%; background:#2e7d32; }
+    .sess-lock { font-size:9px; opacity:0.6; }
+    .dash-record { display:flex; align-items:center; gap:16px; padding:14px 20px; background:#fff; border:1px solid #e2ddd8; border-left:4px solid #e8002d; margin-bottom:14px; }
+    .dash-record.sprint-accent { border-left-color:#f5a623; }
+    .dash-rec-time { font-family:'DM Mono',monospace; font-size:32px; font-weight:500; color:#e8002d; line-height:1; }
+    .dash-record.sprint-accent .dash-rec-time { color:#f5a623; }
+    .dash-rec-lbl { font-size:10px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:#e8002d; margin-bottom:4px; font-family:'Barlow Condensed',sans-serif; }
+    .dash-record.sprint-accent .dash-rec-lbl { color:#f5a623; }
+    .dash-rec-driver { font-family:'Barlow Condensed',sans-serif; font-size:18px; font-weight:700; text-transform:uppercase; letter-spacing:0.04em; color:#1a1a1a; }
+    .dash-rec-detail { font-size:12px; color:#888; margin-top:3px; font-family:'DM Mono',monospace; }
+    .dash-stats { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:14px; }
+    .dash-stat { background:#fff; border:1px solid #e2ddd8; border-radius:8px; padding:14px 16px; }
+    .dash-stat-lbl { font-size:10px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:#888; margin-bottom:6px; font-family:'Barlow Condensed',sans-serif; }
+    .dash-stat-val { font-size:26px; font-weight:500; line-height:1; font-family:'DM Mono',monospace; color:#1a1a1a; }
+    .dash-stat-val.sv-red { color:#e8002d; }
+    .dash-stat-val.sv-orange { color:#f5a623; }
+    .dash-stat-val.sv-green { color:#2e7d32; }
+    .dash-stat-sub { font-size:11px; color:#888; margin-top:5px; font-family:'DM Mono',monospace; }
+    .dash-two { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:14px; }
+    .dash-card { background:#fff; border:1px solid #e2ddd8; border-radius:8px; padding:16px 18px; }
+    .dash-card-lbl { font-size:10px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:#888; margin-bottom:12px; font-family:'Barlow Condensed',sans-serif; }
+    .ammo-item { display:flex; gap:10px; align-items:flex-start; padding:10px 0; border-bottom:1px solid #f0ede8; }
+    .ammo-item:last-child { border-bottom:none; }
+    .ammo-dot { width:6px; height:6px; border-radius:50%; background:#e8002d; flex-shrink:0; margin-top:7px; }
+    .ammo-text { font-size:13px; color:#1a1a1a; line-height:1.55; }
+    .ammo-text strong { font-weight:600; }
+    .dash-alert { display:flex; gap:10px; align-items:flex-start; padding:10px 12px; border-radius:6px; margin-bottom:8px; }
+    .dash-alert:last-child { margin-bottom:0; }
+    .da-red { background:#fde8eb; }
+    .da-amber { background:#fff8e1; }
+    .da-blue { background:#e8f0fc; }
+    .dash-alert-icon { font-size:14px; flex-shrink:0; padding-top:1px; }
+    .dash-alert-body { font-size:13px; line-height:1.5; }
+    .dash-alert-body strong { font-weight:600; display:block; margin-bottom:2px; }
+    .da-red .dash-alert-body { color:#7a0010; }
+    .da-amber .dash-alert-body { color:#7a3d00; }
+    .da-blue .dash-alert-body { color:#0a3060; }
+    .lock-screen { border:2px dashed #d0ccc8; border-radius:8px; padding:36px 24px; text-align:center; margin-bottom:14px; background:#faf8f5; }
+    .lock-icon { font-size:36px; margin-bottom:12px; }
+    .lock-title { font-size:18px; font-weight:700; font-family:'Barlow Condensed',sans-serif; text-transform:uppercase; letter-spacing:0.06em; color:#1a1a1a; margin-bottom:8px; }
+    .lock-sub { font-size:13px; color:#777; margin-bottom:8px; line-height:1.6; max-width:400px; margin-left:auto; margin-right:auto; }
+    .lock-warning { font-size:11px; color:#e8002d; font-family:'DM Mono',monospace; font-weight:600; letter-spacing:0.04em; margin-bottom:20px; }
+    .unlock-btn { display:inline-block; padding:11px 28px; background:#1a1a1a; color:#fff; border-radius:20px; font-size:13px; font-weight:700; cursor:pointer; border:none; letter-spacing:0.06em; font-family:'Barlow Condensed',sans-serif; text-transform:uppercase; }
+    .unlock-btn:hover { background:#333; }
+    .unlocked-badge { display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:600; padding:3px 12px; border-radius:20px; background:#e8f5e8; color:#2e7d32; margin-bottom:12px; font-family:'DM Mono',monospace; }
+    @media (min-width:701px) and (max-width:1200px) {
+      .ammo-text { font-size:15px; }
+      .dash-alert-body { font-size:15px; }
+      .dash-stat-val { font-size:28px; }
+      .dash-rec-time { font-size:38px; }
+      .dash-rec-driver { font-size:22px; }
+      .sess-btn { font-size:14px; padding:9px 16px; }
+      .spoiler-title { font-size:18px; }
+      .spoiler-desc { font-size:13px; }
+    }
+    @media (max-width:700px) {
+      .dash-stats { grid-template-columns:1fr 1fr; }
+      .dash-two { grid-template-columns:1fr; }
+      .spoiler-banner { flex-direction:column; align-items:flex-start; gap:10px; }
+    }
+    @media (min-width:701px) and (max-width:900px) {
+      .dash-stats { grid-template-columns:1fr 1fr; }
+      .dash-two { grid-template-columns:1fr; }
+    }
+    @media (min-width:701px) and (max-width:1200px) {
+      .ammo-text { font-size:15px; }
+      .dash-alert-body { font-size:15px; }
+      .dash-stat-val { font-size:28px; }
+      .dash-rec-time { font-size:38px; }
+      .dash-rec-driver { font-size:22px; }
+      .sess-btn { font-size:14px; padding:9px 16px; }
+    }
+    @media (max-width:700px) {
+      .dash-stats { grid-template-columns:1fr 1fr; }
+      .dash-two { grid-template-columns:1fr; }
+    }
+    @media (min-width:701px) and (max-width:900px) {
+      .dash-stats { grid-template-columns:1fr 1fr; }
+      .dash-two { grid-template-columns:1fr; }
+    }
+    @media (min-width: 701px) and (max-width: 900px) {
+      .two-col, .three-col { grid-template-columns: 1fr; }
+      .tyre-char-grid { grid-template-columns: 1fr; }
+      .track-layout { grid-template-columns: 1fr; }
+      .record-hero { flex-direction: column; gap: 16px; }
     }
   </style>
 </head>
@@ -734,6 +903,26 @@
     </div>
   </section>
 
+  <!-- Guide / Dashboard -->
+  <section id="page-guide" class="page">
+    <div class="dash-header">
+      <div class="spoiler-banner">
+        <div class="spoiler-banner-left">
+          <div class="spoiler-shield">🛡</div>
+          <div>
+            <div class="spoiler-title">Spoiler-safe mode is on</div>
+            <div class="spoiler-desc">2026 results are hidden until you choose to reveal them. Safe to open at any time — even mid-race.</div>
+          </div>
+        </div>
+        <div class="spoiler-status">✓ Protected</div>
+      </div>
+      <div class="dash-title">🏁 Miami GP 2026</div>
+      <div class="dash-subtitle">Miami International Autodrome · Select a session to get context and conversation ammo</div>
+    </div>
+    <div class="sess-bar" id="dash-sess-bar"></div>
+    <div id="dash-content"></div>
+  </section>
+
 </main>
 
 <script>
@@ -908,13 +1097,18 @@ function render(d) {
   el('nav-round').textContent = `${c.round} · ${c.years}`;
 
   const tabs = [
+    ['guide','Race Guide','NEW'], ['track','Track Guide','19 T'],
     ['q1','Q1',s.q1.nav_badge], ['q2','Q2',s.q2.nav_badge], ['q3','Q3',s.q3.nav_badge],
     ['sq','Sprint Quali',s.sq.nav_badge], ['sprint','Sprint',s.sprint.nav_badge],
-    ['race','Grand Prix',s.race.nav_badge], ['track','Track Guide','19 T']
+    ['race','Grand Prix',s.race.nav_badge]
   ];
   el('nav-tabs').innerHTML = tabs.map(([id, label, badge], i) =>
     `<div class="nav-item${i===0?' active':''}" data-page="${id}">${label} <span class="nav-badge">${badge}</span></div>`
   ).join('');
+
+  // Set guide as default active page
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-guide').classList.add('active');
 
   // Helper: render a standard qualifying session
   function renderQualSession(key, top3Key) {
@@ -986,6 +1180,188 @@ function render(d) {
   el('tyre-key-note').innerHTML = `<strong style="color:#1a1a1a;">Key characteristic:</strong> ${c.track.tyres.key_note}`;
   el('tyre-compounds').innerHTML = tyreCompounds(c.track.tyres.compounds);
   el('strategy-history').innerHTML = strategyHistory(c.track.tyres.strategy_history);
+
+  // Dashboard — rendered by separate module below
+  renderDashboard(d.dashboard);
+}
+
+// ─── Dashboard / Race Guide ────────────────────────────────────────────────
+const DASH_KEY = 'miami2026_unlocked';
+
+function dashGetUnlocked() {
+  try { return JSON.parse(localStorage.getItem(DASH_KEY) || '[]'); } catch(e) { return []; }
+}
+function dashSetUnlocked(arr) {
+  try { localStorage.setItem(DASH_KEY, JSON.stringify(arr)); } catch(e) {}
+}
+function dashIsUnlocked(id) { return dashGetUnlocked().includes(id); }
+function dashUnlock(id) {
+  const u = dashGetUnlocked();
+  if (!u.includes(id)) { u.push(id); dashSetUnlocked(u); }
+}
+
+let dashCurrent = 'fp1';
+let dashData = null;
+
+// ── Schedule awareness ──────────────────────────────────────
+function getSessionStatus(schedule) {
+  if (!schedule || !schedule.sessions || !schedule.sessions.length) return null;
+  const now = Date.now();
+  let live = null, next = null, last = null;
+
+  for (const s of schedule.sessions) {
+    const start = new Date(s.start).getTime();
+    const end   = start + s.duration_mins * 60 * 1000;
+    if (now >= start && now < end) { live = s; break; }
+    if (now < start && !next) next = s;
+    if (now >= end) last = s;
+  }
+
+  if (live) return { id: live.id, state: 'live',     label: live.label,  msg: '🔴 Live now' };
+  if (next) return { id: next.id, state: 'upcoming', label: next.label,  msg: '⏭ Up next' };
+  if (last) return { id: last.id, state: 'recent',   label: last.label,  msg: '✓ Weekend complete — last session' };
+  return { id: schedule.sessions[0].id, state: 'preweekend', label: schedule.sessions[0].label, msg: '📅 Weekend hasn\'t started yet' };
+}
+
+function getSessionTime(id, schedule) {
+  if (!schedule || !schedule.sessions) return null;
+  return schedule.sessions.find(s => s.id === id) || null;
+}
+
+function formatSessionTime(sched) {
+  if (!sched) return '';
+  const start = new Date(sched.start);
+  const end   = new Date(start.getTime() + sched.duration_mins * 60 * 1000);
+  const fmt   = d => d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  const day   = start.toLocaleDateString([], { weekday: 'long', month: 'short', day: 'numeric' });
+  return `${day} · ${fmt(start)} – ${fmt(end)} ET`;
+}
+
+function renderDashboard(d) {
+  dashData = d;
+  // Smart auto-select
+  const status = getSessionStatus(d.schedule);
+  if (status) dashCurrent = status.id;
+  renderDashBar(status);
+  renderDashYouAreHere(status, d.schedule);
+  renderDashContent();
+}
+
+function renderDashBar(status) {
+  const bar = el('dash-sess-bar');
+  if (!bar || !dashData) return;
+  bar.innerHTML = dashData.sessions.map(s => {
+    const locked  = !dashIsUnlocked(s.id);
+    const active  = s.id === dashCurrent;
+    const isLive  = status && status.state === 'live'     && status.id === s.id;
+    const isNext  = status && status.state === 'upcoming' && status.id === s.id;
+    let extra = '';
+    if (isLive) extra = '<span style="width:7px;height:7px;border-radius:50%;background:#e8002d;display:inline-block;"></span>';
+    else if (isNext) extra = '<span style="font-size:9px;opacity:0.7;">⏭</span>';
+    return `<button class="sess-btn${s.sprint ? ' s-sprint' : ''}${active ? ' s-active' : ''}${locked ? ' s-locked' : ' s-unlocked'}" data-id="${s.id}">${s.label} ${extra}<span class="sess-tick"></span><span class="sess-lock">🔒</span></button>`;
+  }).join('');
+  bar.querySelectorAll('.sess-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      dashCurrent = btn.dataset.id;
+      renderDashBar(status);
+      renderDashContent();
+    });
+  });
+}
+
+function renderDashYouAreHere(status, schedule) {
+  const existing = el('dash-you-are-here');
+  if (existing) existing.remove();
+  if (!status) return;
+
+  const sched   = getSessionTime(status.id, schedule);
+  const timeStr = formatSessionTime(sched);
+
+  const stateStyles = {
+    live:       'background:#e8002d;color:#fff;',
+    upcoming:   'background:#1a1a1a;color:#fff;',
+    recent:     'background:#f0ede8;color:#555;',
+    preweekend: 'background:#f0ede8;color:#555;'
+  };
+
+  const div = document.createElement('div');
+  div.id = 'dash-you-are-here';
+  div.style.cssText = `display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-radius:8px;margin-bottom:14px;flex-wrap:wrap;${stateStyles[status.state]}`;
+  div.innerHTML = `
+    <div style="display:flex;align-items:center;gap:10px;">
+      <span style="font-size:15px;">${status.state === 'live' ? '🔴' : status.state === 'upcoming' ? '⏭' : '✓'}</span>
+      <div>
+        <div style="font-family:'Barlow Condensed',sans-serif;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;">${status.msg} — ${status.label}</div>
+        ${timeStr ? `<div style="font-size:11px;opacity:0.75;font-family:'DM Mono',monospace;margin-top:2px;">${timeStr}</div>` : ''}
+      </div>
+    </div>
+    <div style="font-size:11px;font-family:'DM Mono',monospace;opacity:0.8;">Auto-selected · no spoilers above</div>`;
+
+  const sessBar = el('dash-sess-bar');
+  sessBar.parentNode.insertBefore(div, sessBar);
+}
+
+function renderDashContent() {
+  const area = el('dash-content');
+  if (!area || !dashData) return;
+  const sess = dashData.data[dashCurrent];
+  const h = sess.historical;
+  const unlocked = dashIsUnlocked(dashCurrent);
+  const accent = sess.sprint_accent ? ' sprint-accent' : '';
+  const typeMap = { red: 'da-red', amber: 'da-amber', blue: 'da-blue' };
+
+  area.innerHTML = `
+    <div class="dash-record${accent}">
+      <div>
+        <div class="dash-rec-lbl">${h.record.label}</div>
+        <div class="dash-rec-time">${h.record.time}</div>
+      </div>
+      <div>
+        <div class="dash-rec-driver">${h.record.driver}</div>
+        <div class="dash-rec-detail">${h.record.detail}</div>
+      </div>
+    </div>
+    <div class="dash-stats">
+      ${h.stats.map(s => `
+        <div class="dash-stat">
+          <div class="dash-stat-lbl">${s.label}</div>
+          <div class="dash-stat-val ${s.cls ? 'sv-'+s.cls : ''}">${s.value}</div>
+          <div class="dash-stat-sub">${s.sub}</div>
+        </div>`).join('')}
+    </div>
+    <div class="dash-two">
+      <div class="dash-card">
+        <div class="dash-card-lbl">Conversation ammo 🎙️</div>
+        ${h.ammo.map(a => `<div class="ammo-item"><div class="ammo-dot"></div><div class="ammo-text"><strong>${a.title}</strong> ${a.body}</div></div>`).join('')}
+      </div>
+      <div class="dash-card">
+        <div class="dash-card-lbl">Watch for 👀</div>
+        ${h.alerts.map(a => `<div class="dash-alert ${typeMap[a.type]}"><div class="dash-alert-icon">${a.icon}</div><div class="dash-alert-body"><strong>${a.title}</strong>${a.body}</div></div>`).join('')}
+      </div>
+    </div>
+    ${unlocked
+      ? `<div class="dash-card">
+           <div class="unlocked-badge">✓ 2026 results unlocked</div>
+           <div class="dash-card-lbl">2026 session results</div>
+           <div style="font-size:13px;color:#555;line-height:1.6;">${sess.result_2026.content}</div>
+         </div>`
+      : `<div class="lock-screen">
+           <div class="lock-icon">🔒</div>
+           <div class="lock-title">2026 ${sess.historical.record.label.split('(')[0].trim()} results are hidden</div>
+           <div class="lock-sub">Everything above this line is historical (2022–2025) and completely spoiler-free. The 2026 results for this session are locked until you choose to see them.</div>
+           <div class="lock-warning">⚠ Once revealed, results cannot be re-hidden</div>
+           <button class="unlock-btn" data-id="${dashCurrent}">I've watched this session — reveal results</button>
+         </div>`
+    }`;
+
+  const btn = area.querySelector('.unlock-btn');
+  if (btn) {
+    btn.addEventListener('click', () => {
+      dashUnlock(btn.dataset.id);
+      renderDashBar();
+      renderDashContent();
+    });
+  }
 }
 
 // ─── Navigation ────────────────────────────────────────────
@@ -1001,7 +1377,7 @@ document.addEventListener('click', e => {
 });
 
 // ─── Load data ─────────────────────────────────────────────
-fetch('miami_gp.json')
+fetch('miami.json')
   .then(r => r.json())
   .then(render)
   .catch(err => {

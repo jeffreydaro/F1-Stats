@@ -1,0 +1,1589 @@
+{
+  "circuit": {
+    "name": "Miami Grand Prix",
+    "venue": "Miami International Autodrome",
+    "location": "Miami Gardens, Florida",
+    "round": "Round 6",
+    "years": "2022\u20132025",
+    "stats": {
+      "length_km": "5.412",
+      "length_mi": "3.363",
+      "laps": "57",
+      "race_distance_km": "308",
+      "race_distance_mi": "191",
+      "turns": "19",
+      "turns_detail": "7R / 12L",
+      "drs_zones": "3",
+      "drs_detail": "T9 \u00b7 T16 \u00b7 T19",
+      "lap_record_time": "1:29.708",
+      "lap_record_driver": "VER",
+      "lap_record_year": "2023",
+      "top_speed_kmh": "355",
+      "top_speed_mph": "221",
+      "top_speed_year": "2024",
+      "surface": "Smooth",
+      "surface_detail": "resurf. 2023"
+    },
+    "track": {
+      "subtitle": "5.412 km (3.363 mi) \u00b7 19 turns \u00b7 Anti-clockwise",
+      "map_attribution": "By GabrielStella \u2014 Own work, CC BY-SA 3.0",
+      "map_attribution_url": "https://commons.wikimedia.org/w/index.php?curid=103863916",
+      "turns": [
+        {
+          "id": "T1",
+          "name": "Right-hander",
+          "tags": [
+            "OVERTAKE",
+            "BRAKE",
+            "DRS END"
+          ],
+          "tag_classes": [
+            "tag-ovt",
+            "tag-brk",
+            "tag-drs"
+          ],
+          "notes": "90\u00b0 right after 400m (1,312 ft) pit straight. Medium-speed entry, opens on exit. Key overtaking zone on lap 1 and after restarts. Braking from ~310 km/h (~193 mph).",
+          "incident": "2025: Verstappen locked up, collided with Norris L1"
+        },
+        {
+          "id": "T2",
+          "name": "Fast left flick",
+          "tags": [
+            "FLAT"
+          ],
+          "tag_classes": [
+            "tag-flat"
+          ],
+          "notes": "Usually taken flat out. Fast direction change setting up T3. Track limits important here \u2014 drivers lose time on the exit kerb.",
+          "incident": "2025: Hamilton lost 0.016s vs Verstappen in Q2"
+        },
+        {
+          "id": "T3",
+          "name": "Sweeping right",
+          "tags": [
+            "FULL THROTTLE"
+          ],
+          "tag_classes": [
+            "tag-flat"
+          ],
+          "notes": "Long sweeping right under full throttle. Car placement crucial for the short straight into T4\u20135.",
+          "incident": "\u2014"
+        },
+        {
+          "id": "T4\u20135",
+          "name": "High-speed S",
+          "tags": [
+            "TECHNICAL"
+          ],
+          "tag_classes": [
+            "tag-tech"
+          ],
+          "notes": "Fast left\u2013right taken at high speed. Tests aerodynamic balance. Drivers sometimes attempt opportunistic moves here on lap 1.",
+          "incident": "\u2014"
+        },
+        {
+          "id": "T6\u20138",
+          "name": "Triple hairpin",
+          "tags": [
+            "BRAKING ZONE",
+            "TECHNICAL"
+          ],
+          "tag_classes": [
+            "tag-brk",
+            "tag-tech"
+          ],
+          "notes": "Long triple-apex hairpin complex. Exit onto the DRS straight is critical \u2014 mistakes here cost significant time down the straight. White/blue lines added in 2025 for clearer reference.",
+          "incident": "2025: DRS detection point 90m after T8"
+        },
+        {
+          "id": "T9\u201310",
+          "name": "DRS straight",
+          "tags": [
+            "DRS ZONE 1"
+          ],
+          "tag_classes": [
+            "tag-drs"
+          ],
+          "notes": "Officially corners but effectively a long curved straight. DRS activates 30m past T9 (moved 75m earlier in 2025 to boost overtaking). Detection point at T8+90m.",
+          "incident": "\u2014"
+        },
+        {
+          "id": "T11",
+          "name": "Left \u2014 chicane entry",
+          "tags": [
+            "OVERTAKE",
+            "HEAVY BRAKE",
+            "DRS END"
+          ],
+          "tag_classes": [
+            "tag-ovt",
+            "tag-brk",
+            "tag-drs"
+          ],
+          "notes": "Primary overtaking spot. Heavy braking at end of DRS zone 1. Leads into the slow stadium complex. Side-by-side racing common as the track widens briefly.",
+          "incident": "2024: Norris overtook Verstappen here en route to maiden win"
+        },
+        {
+          "id": "T12\u201313",
+          "name": "Stadium complex",
+          "tags": [
+            "TECHNICAL"
+          ],
+          "tag_classes": [
+            "tag-tech"
+          ],
+          "notes": "Technical section wrapping around Hard Rock Stadium. Left\u2013right flicks demand precision. Important for lap time due to exit speed onto the back straight.",
+          "incident": "\u2014"
+        },
+        {
+          "id": "T14\u201315",
+          "name": "Chicane \u2014 uphill/down",
+          "tags": [
+            "BRAKING",
+            "ELEVATION"
+          ],
+          "tag_classes": [
+            "tag-brk",
+            "tag-tech"
+          ],
+          "notes": "Notoriously tricky chicane \u2014 starts uphill then crests and drops toward T16. Drivers often graze walls on exit. Loathed by drivers.",
+          "incident": "2024: Multiple drivers tapped T16 wall in SQ2"
+        },
+        {
+          "id": "T16",
+          "name": "90\u00b0 left exit",
+          "tags": [
+            "DRS 2 START"
+          ],
+          "tag_classes": [
+            "tag-drs"
+          ],
+          "notes": "Crucial 90\u00b0 left onto the 1.2 km (0.75 mi) back straight. Strong exit essential \u2014 feeds the longest DRS zone. Wall on exit catches drivers who run wide. Speed trap between T16 and T17.",
+          "incident": "2024: Hamilton hit wall on exit in SQ2"
+        },
+        {
+          "id": "T17",
+          "name": "Hairpin",
+          "tags": [
+            "OVERTAKE",
+            "HEAVIEST BRAKE",
+            "DRS END"
+          ],
+          "tag_classes": [
+            "tag-ovt",
+            "tag-brk",
+            "tag-drs"
+          ],
+          "notes": "Heaviest braking zone on the circuit. Deceleration from ~325 km/h (~202 mph) to ~67 km/h (~42 mph) in under 100m (330 ft). Tight left hairpin \u2014 opens on exit. If move fails, DRS 3 gives a second shot into T1.",
+          "incident": "2025: Alonso/Lawson collision on sprint L14"
+        },
+        {
+          "id": "T18\u201319",
+          "name": "Fast chicane",
+          "tags": [
+            "ON THROTTLE",
+            "DRS 3 START"
+          ],
+          "tag_classes": [
+            "tag-flat",
+            "tag-drs"
+          ],
+          "notes": "Fast chicane taken on throttle application. Leads onto the start/finish straight. DRS zone 3 activates after T19, giving a final overtaking shot into T1.",
+          "incident": "\u2014"
+        }
+      ],
+      "tyres": {
+        "key_note": "Degradation at Miami is <em>primarily thermal</em>, not abrasive. The smooth 2023-resurfaced tarmac produces low mechanical wear, but Florida's heat drives track temps past 131\u00b0F. Tyre life is better than it looks \u2014 all four editions have been one-stop races.",
+        "compounds": [
+          {
+            "code": "S",
+            "class": "tc-s",
+            "name": "Soft \u2014 C5",
+            "role": "Qualifying + late stops",
+            "description": "Fastest compound. Used by all drivers in Q1\u2013Q3. In the race, held for final stint overcuts or late-race fastest lap attempts. Thermal cliff risk at very high track temps above 131\u00b0F. Showed surprisingly low degradation in 2025 when used in the race.",
+            "deg_pct": 65,
+            "pace_pct": 95,
+            "bar_color": "#e8002d"
+          },
+          {
+            "code": "M",
+            "class": "tc-m",
+            "name": "Medium \u2014 C4",
+            "role": "Opening stint favourite",
+            "description": "Preferred opening stint tyre \u2014 15 of 20 drivers started on mediums in 2024. Offers a good balance of pace and thermal resilience for the first 20\u201330 laps. Performance delta vs hard is small at Miami due to the low-abrasion surface.",
+            "deg_pct": 42,
+            "pace_pct": 78,
+            "bar_color": "#d4900e"
+          },
+          {
+            "code": "H",
+            "class": "tc-h",
+            "name": "Hard \u2014 C3",
+            "role": "Long second stint",
+            "description": "Standard second stint tyre in a one-stop strategy. Can run to the end of a 57-lap race comfortably. Low deg risk \u2014 drivers can push more than they typically would on a hard compound.",
+            "deg_pct": 22,
+            "pace_pct": 60,
+            "bar_color": "#888"
+          }
+        ],
+        "strategy_history": [
+          {
+            "year": "2022",
+            "stops": "1-stop",
+            "detail": "M \u2192 H \u00b7 SC influenced"
+          },
+          {
+            "year": "2023",
+            "stops": "1-stop",
+            "detail": "M \u2192 H \u00b7 clean race"
+          },
+          {
+            "year": "2024",
+            "stops": "1-stop",
+            "detail": "M \u2192 H \u00b7 VSC then SC"
+          },
+          {
+            "year": "2025",
+            "stops": "1-stop",
+            "detail": "M \u2192 H \u00b7 VSC lap 28"
+          }
+        ]
+      }
+    }
+  },
+  "sessions": {
+    "q1": {
+      "title": "Qualifying 1",
+      "subtitle": "Q1 \u00b7 Miami International Autodrome \u00b7 2022\u20132025",
+      "nav_badge": "18 MIN",
+      "record": {
+        "label": "Best Q1 time (all-time)",
+        "time": "1:26.870",
+        "driver": "Max Verstappen",
+        "detail": "Red Bull Racing \u00b7 Honda RBPT \u00b7 2025"
+      },
+      "top3": [
+        {
+          "pos": 1,
+          "driver": "Max Verstappen",
+          "team": "Red Bull \u00b7 Honda RBPT \u00b7 2025",
+          "team_color": "#3671c6",
+          "time": "1:26.870"
+        },
+        {
+          "pos": 2,
+          "driver": "Lando Norris",
+          "team": "McLaren \u00b7 Mercedes \u00b7 2025",
+          "team_color": "#ff8000",
+          "time": "1:26.950"
+        },
+        {
+          "pos": 3,
+          "driver": "Oscar Piastri",
+          "team": "McLaren \u00b7 Mercedes \u00b7 2025",
+          "team_color": "#ff8000",
+          "time": "1:27.050"
+        }
+      ],
+      "weather": {
+        "label": "Weather (2025 Q1)",
+        "icon_air": "\u2600\ufe0f",
+        "air_temp": "82\u00b0F",
+        "icon_track": "\ud83d\udee3",
+        "track_temp": "126\u00b0F",
+        "humidity": "58%"
+      },
+      "tyres": [
+        {
+          "class": "tc-s",
+          "code": "S",
+          "name": "Soft (C5)",
+          "detail": "new"
+        },
+        {
+          "class": "tc-m",
+          "code": "M",
+          "name": "Medium (C4)",
+          "detail": "some"
+        }
+      ],
+      "events": [
+        {
+          "year": "2025",
+          "text": "Hulkenberg, Alonso, Gasly, Stroll and Bearman all eliminated \u2014 Alonso's car had been rebuilt overnight after his sprint crash.",
+          "tag": "Drama",
+          "tag_class": "tag-drama"
+        },
+        {
+          "year": "2024",
+          "text": "Alex Albon's lap time deleted for cutting the T14/15 chicane, dropping him from 16th to last in Q1.",
+          "tag": "Drama",
+          "tag_class": "tag-drama"
+        },
+        {
+          "year": "2023",
+          "text": "Verstappen set fastest Q1 time of 1:27.294 on his way to the all-time circuit qualifying record in Q2.",
+          "tag": "Record",
+          "tag_class": "tag-record"
+        }
+      ]
+    },
+    "q2": {
+      "title": "Qualifying 2",
+      "subtitle": "Q2 \u00b7 Miami International Autodrome \u00b7 2022\u20132025",
+      "nav_badge": "15 MIN",
+      "record": {
+        "label": "All-time circuit track record (Q2)",
+        "time": "1:26.814",
+        "driver": "Max Verstappen",
+        "detail": "Red Bull Racing \u00b7 Honda RBPT \u00b7 2023 \u00b7 Fastest ever lap at Miami"
+      },
+      "top3": [
+        {
+          "pos": 1,
+          "driver": "Max Verstappen",
+          "team": "Red Bull \u00b7 Honda RBPT \u00b7 2023",
+          "team_color": "#3671c6",
+          "time": "1:26.814"
+        },
+        {
+          "pos": 2,
+          "driver": "Oscar Piastri",
+          "team": "McLaren \u00b7 Mercedes \u00b7 2025",
+          "team_color": "#ff8000",
+          "time": "1:26.269"
+        },
+        {
+          "pos": 3,
+          "driver": "Lando Norris",
+          "team": "McLaren \u00b7 Mercedes \u00b7 2025",
+          "team_color": "#ff8000",
+          "time": "1:26.464"
+        }
+      ],
+      "weather": {
+        "label": "Weather (2023 record lap)",
+        "icon_air": "\u2600\ufe0f",
+        "air_temp": "81\u00b0F",
+        "icon_track": "\ud83d\udee3",
+        "track_temp": "131\u00b0F",
+        "humidity": "54%"
+      },
+      "tyres": [
+        {
+          "class": "tc-s",
+          "code": "S",
+          "name": "Soft",
+          "detail": "new"
+        }
+      ],
+      "events": [
+        {
+          "year": "2023",
+          "text": "Verstappen's Q2 time of 1:26.814 is the fastest lap ever set at Miami \u2014 faster than his own pole time. He then had a mechanical issue and could not set a Q3 lap, meaning the pole time was slower than his Q2 benchmark.",
+          "tag": "Record",
+          "tag_class": "tag-record"
+        },
+        {
+          "year": "2025",
+          "text": "Lewis Hamilton eliminated in Q2 for the first time in 2025 \u2014 only 0.039s off a Q3 place, losing 0.016s in Turn 2 alone.",
+          "tag": "Drama",
+          "tag_class": "tag-drama"
+        },
+        {
+          "year": "2024",
+          "text": "Both Mercedes eliminated in Q2 \u2014 Hamilton reported hitting the wall on exit of T16, Russell missed out by the smallest of margins.",
+          "tag": "Drama",
+          "tag_class": "tag-drama"
+        }
+      ]
+    },
+    "q3": {
+      "title": "Qualifying 3",
+      "subtitle": "Q3 \u00b7 Pole position records at Miami \u00b7 2022\u20132025",
+      "nav_badge": "12 MIN",
+      "record": {
+        "label": "Pole position record",
+        "time": "1:26.204",
+        "driver": "Max Verstappen",
+        "detail": "Red Bull Racing \u00b7 Honda RBPT \u00b7 2025 \u00b7 0.065s ahead of Norris"
+      },
+      "poles": [
+        {
+          "year": "2025",
+          "driver": "Max Verstappen",
+          "team": "Red Bull \u00b7 Honda RBPT",
+          "team_color": "#3671c6",
+          "time": "1:26.204"
+        },
+        {
+          "year": "2024",
+          "driver": "Max Verstappen",
+          "team": "Red Bull \u00b7 Honda RBPT",
+          "team_color": "#3671c6",
+          "time": "1:27.241"
+        },
+        {
+          "year": "2023",
+          "driver": "Carlos Sainz",
+          "team": "Ferrari",
+          "team_color": "#e8002d",
+          "time": "1:26.966"
+        },
+        {
+          "year": "2022",
+          "driver": "Charles Leclerc",
+          "team": "Ferrari",
+          "team_color": "#e8002d",
+          "time": "1:28.796"
+        }
+      ],
+      "weather": {
+        "label": "Weather (2025 pole lap)",
+        "icon_air": "\u2600\ufe0f",
+        "air_temp": "82\u00b0F",
+        "icon_track": "\ud83d\udee3",
+        "track_temp": "126\u00b0F",
+        "humidity": "58%"
+      },
+      "tyres": [
+        {
+          "class": "tc-s",
+          "code": "S",
+          "name": "Soft (C5)",
+          "detail": "new"
+        }
+      ],
+      "events": [
+        {
+          "year": "2025",
+          "text": "Verstappen secured a third Miami pole just days after becoming a father \u2014 0.065s clear of Norris. Antonelli impressed with P3 for Mercedes, outpacing Piastri.",
+          "tag": "Record",
+          "tag_class": "tag-record"
+        },
+        {
+          "year": "2024",
+          "text": "Polesitter has never won the Miami GP \u2014 all four race winners have started P3 or lower. Verstappen took pole but finished 2nd; pattern held again.",
+          "tag": "Drama",
+          "tag_class": "tag-drama"
+        },
+        {
+          "year": "2023",
+          "text": "Sainz took pole for Ferrari after Verstappen's mechanical issue prevented him setting a Q3 lap despite having the outright fastest time in Q2.",
+          "tag": "Drama",
+          "tag_class": "tag-drama"
+        }
+      ]
+    },
+    "sq": {
+      "title": "Sprint Qualifying",
+      "subtitle": "SQ \u00b7 Sprint shootout records at Miami \u00b7 2024\u20132025",
+      "nav_badge": "SQ",
+      "sprint_accent": true,
+      "record": {
+        "label": "SQ pole record",
+        "time": "1:26.482",
+        "driver": "Kimi Antonelli",
+        "detail": "Mercedes \u00b7 2025 \u00b7 First ever sprint pole"
+      },
+      "poles": [
+        {
+          "year": "2025",
+          "driver": "Kimi Antonelli",
+          "team": "Mercedes",
+          "team_color": "#27f4d2",
+          "time": "1:26.482"
+        },
+        {
+          "year": "2024",
+          "driver": "Max Verstappen",
+          "team": "Red Bull \u00b7 Honda RBPT",
+          "team_color": "#3671c6",
+          "time": "1:27.641"
+        }
+      ],
+      "weather": {
+        "label": "Weather (2025 SQ)",
+        "icon_air": "\u26c8",
+        "air_temp": "79\u00b0F",
+        "icon_track": "\ud83d\udee3",
+        "track_temp": "100\u00b0F",
+        "humidity": "82%"
+      },
+      "tyres": [
+        {
+          "class": "tc-h",
+          "code": "H",
+          "name": "Hard (C3)",
+          "detail": "SQ1"
+        },
+        {
+          "class": "tc-m",
+          "code": "M",
+          "name": "Med (C4)",
+          "detail": "SQ2"
+        },
+        {
+          "class": "tc-s",
+          "code": "S",
+          "name": "Soft (C5)",
+          "detail": "SQ3"
+        }
+      ],
+      "events": [
+        {
+          "year": "2025",
+          "text": "18-year-old Antonelli claimed his first ever sprint pole \u2014 stunned the field by 0.045s over Piastri. Verstappen and Tsunoda both struggled badly and went out in SQ1.",
+          "tag": "Record",
+          "tag_class": "tag-record"
+        },
+        {
+          "year": "2024",
+          "text": "Norris led SQ1 and SQ2 on mediums, posting a time that would have topped SQ3 \u2014 but switched to softs in the shootout and lost pace dramatically, finishing 9th.",
+          "tag": "Drama",
+          "tag_class": "tag-drama"
+        },
+        {
+          "year": "2024",
+          "text": "Both Hamilton and Russell eliminated in SQ2 \u2014 Hamilton clipped the wall at T16 exit, Mercedes had a possible pit lane infringement investigated.",
+          "tag": "Drama",
+          "tag_class": "tag-drama"
+        }
+      ]
+    },
+    "sprint": {
+      "title": "Sprint Race",
+      "subtitle": "Sprint \u00b7 19 laps \u00b7 Miami International Autodrome \u00b7 2024\u20132025",
+      "nav_badge": "19 LAP",
+      "sprint_accent": true,
+      "record": {
+        "label": "Sprint winner \u2014 most recent",
+        "time": "2025",
+        "driver": "Lando Norris",
+        "detail": "McLaren \u00b7 Wet\u2013dry chaos \u00b7 Won under Safety Car"
+      },
+      "winners": [
+        {
+          "year": "2025",
+          "driver": "Lando Norris",
+          "team": "McLaren \u00b7 Mercedes \u00b7 P2 on grid",
+          "team_color": "#ff8000",
+          "time": "SC finish"
+        },
+        {
+          "year": "2024",
+          "driver": "Max Verstappen",
+          "team": "Red Bull \u00b7 Honda RBPT \u00b7 P1 pole",
+          "team_color": "#3671c6",
+          "time": "29:47.763"
+        }
+      ],
+      "weather": {
+        "label": "Weather (2025 sprint \u2014 wet/dry)",
+        "icon_air": "\ud83c\udf27",
+        "air_temp": "75\u00b0F",
+        "icon_track": "\ud83d\udee3",
+        "track_temp": "84\u00b0F",
+        "humidity": "91%"
+      },
+      "tyres": [
+        {
+          "class": "tc-i",
+          "code": "I",
+          "name": "Inter",
+          "detail": "2025 start"
+        },
+        {
+          "class": "tc-s",
+          "code": "S",
+          "name": "Soft",
+          "detail": "2025 dry"
+        },
+        {
+          "class": "tc-s",
+          "code": "S",
+          "name": "Soft",
+          "detail": "2024"
+        }
+      ],
+      "events": [
+        {
+          "year": "2025",
+          "text": "Heavy pre-race rain caused a delayed start on intermediates. Leclerc crashed into the barriers on his formation lap. Piastri led until pitting for slicks on lap 13 \u2014 Norris timed his stop perfectly as the Safety Car was deployed for an Alonso/Lawson clash, emerging ahead to win under caution.",
+          "tag": "Safety car",
+          "tag_class": "tag-sc"
+        },
+        {
+          "year": "2025",
+          "text": "Verstappen received a 10-second penalty for an unsafe pit release, colliding with Antonelli in the pitlane. Lawson penalised for forcing Alonso off track.",
+          "tag": "Penalty",
+          "tag_class": "tag-pen"
+        },
+        {
+          "year": "2024",
+          "text": "Verstappen dominated from pole on dry softs \u2014 won by a comfortable margin over Leclerc and Ricciardo, who delivered an impressive sprint result for RB.",
+          "tag": "Dominant",
+          "tag_class": "tag-record"
+        }
+      ]
+    },
+    "race": {
+      "title": "Grand Prix",
+      "subtitle": "Race \u00b7 57 laps \u00b7 308.326 km (191.6 mi) \u00b7 Miami International Autodrome",
+      "nav_badge": "57 LAP",
+      "record": {
+        "label": "Official lap record",
+        "time": "1:29.708",
+        "driver": "Max Verstappen",
+        "detail": "Red Bull Racing \u00b7 Honda RBPT \u00b7 2023 \u00b7 Lap 55 \u00b7 217 km/h (135 mph) avg"
+      },
+      "podiums": [
+        {
+          "year": "2025",
+          "p1": {
+            "driver": "Oscar Piastri",
+            "team": "McLaren \u00b7 Mercedes",
+            "team_color": "#ff8000",
+            "gap": "\u2014"
+          },
+          "p2": {
+            "driver": "Lando Norris",
+            "team": "McLaren \u00b7 Mercedes",
+            "team_color": "#ff8000",
+            "gap": "+4.6s"
+          },
+          "p3": {
+            "driver": "George Russell",
+            "team": "Mercedes",
+            "team_color": "#27f4d2",
+            "gap": "+37.6s"
+          }
+        },
+        {
+          "year": "2024",
+          "p1": {
+            "driver": "Lando Norris",
+            "team": "McLaren \u00b7 Mercedes",
+            "team_color": "#ff8000",
+            "gap": "\u2014"
+          },
+          "p2": {
+            "driver": "Max Verstappen",
+            "team": "Red Bull \u00b7 Honda RBPT",
+            "team_color": "#3671c6",
+            "gap": "+7.6s"
+          },
+          "p3": {
+            "driver": "Charles Leclerc",
+            "team": "Ferrari",
+            "team_color": "#e8002d",
+            "gap": "+28.2s"
+          }
+        },
+        {
+          "year": "2023",
+          "p1": {
+            "driver": "Max Verstappen",
+            "team": "Red Bull \u00b7 Honda RBPT",
+            "team_color": "#3671c6",
+            "gap": "\u2014"
+          },
+          "p2": {
+            "driver": "Sergio P\u00e9rez",
+            "team": "Red Bull \u00b7 Honda RBPT",
+            "team_color": "#3671c6",
+            "gap": "+5.0s"
+          },
+          "p3": {
+            "driver": "Fernando Alonso",
+            "team": "Aston Martin \u00b7 Mercedes",
+            "team_color": "#358c75",
+            "gap": "+38.1s"
+          }
+        },
+        {
+          "year": "2022",
+          "p1": {
+            "driver": "Max Verstappen",
+            "team": "Red Bull \u00b7 Honda RBPT",
+            "team_color": "#3671c6",
+            "gap": "\u2014"
+          },
+          "p2": {
+            "driver": "Charles Leclerc",
+            "team": "Ferrari",
+            "team_color": "#e8002d",
+            "gap": "+3.8s"
+          },
+          "p3": {
+            "driver": "Carlos Sainz",
+            "team": "Ferrari",
+            "team_color": "#e8002d",
+            "gap": "+9.2s"
+          }
+        }
+      ],
+      "winners": [
+        {
+          "year": "2025",
+          "driver": "Oscar Piastri",
+          "team": "McLaren \u00b7 Mercedes \u00b7 Started P4",
+          "team_color": "#ff8000",
+          "time": "1:31:18.994"
+        },
+        {
+          "year": "2024",
+          "driver": "Lando Norris",
+          "team": "McLaren \u00b7 Mercedes \u00b7 Started P5 \u00b7 Maiden win",
+          "team_color": "#ff8000",
+          "time": "1:30:49.876"
+        },
+        {
+          "year": "2023",
+          "driver": "Max Verstappen",
+          "team": "Red Bull \u00b7 Honda RBPT \u00b7 Started P9",
+          "team_color": "#3671c6",
+          "time": "1:27:38.241"
+        },
+        {
+          "year": "2022",
+          "driver": "Max Verstappen",
+          "team": "Red Bull \u00b7 Honda RBPT \u00b7 Started P3",
+          "team_color": "#3671c6",
+          "time": "1:34:24.258"
+        }
+      ],
+      "weather": {
+        "label": "Weather (2025 race)",
+        "icon_air": "\u2600\ufe0f",
+        "air_temp": "84\u00b0F",
+        "icon_track": "\ud83d\udee3",
+        "track_temp": "133\u00b0F",
+        "humidity": "55%"
+      },
+      "tyres": [
+        {
+          "class": "tc-s",
+          "code": "S",
+          "name": "Soft C5",
+          "detail": ""
+        },
+        {
+          "class": "tc-m",
+          "code": "M",
+          "name": "Med C4",
+          "detail": ""
+        },
+        {
+          "class": "tc-h",
+          "code": "H",
+          "name": "Hard C3",
+          "detail": ""
+        }
+      ],
+      "events": [
+        {
+          "year": "2025",
+          "text": "Verstappen locked up at T1 on lap 1, allowing Norris to pull alongside into T2. Verstappen's car snapped towards the outside, the pair collided, and Verstappen rejoined last. Piastri inherited the lead.",
+          "tag": "Crash",
+          "tag_class": "tag-crash"
+        },
+        {
+          "year": "2025",
+          "text": "VSC deployed on lap 28 after Bearman's engine failure at T4. Russell, still on his first stint in P3, pitted and emerged ahead of Verstappen \u2014 net gain of a position without losing track position.",
+          "tag": "VSC",
+          "tag_class": "tag-sc"
+        },
+        {
+          "year": "2024",
+          "text": "Norris took his maiden F1 victory in his 110th race start \u2014 McLaren's first win since Ricciardo's 2021 Italian GP. Won from P5 on the grid, 7.612s ahead of Verstappen.",
+          "tag": "Record",
+          "tag_class": "tag-record"
+        },
+        {
+          "year": "2023",
+          "text": "Verstappen set the official circuit lap record (1:29.708) on lap 55 on a fresh set of softs \u2014 fastest lap of the race by over 1.5 seconds. Won from P9 on the grid.",
+          "tag": "Lap record",
+          "tag_class": "tag-record"
+        },
+        {
+          "year": "2022",
+          "text": "Inaugural Miami GP \u2014 Safety Car deployed mid-race for debris. Verstappen won from P3 by 3.786 seconds over Leclerc; smallest winning margin in Miami history.",
+          "tag": "Safety car",
+          "tag_class": "tag-sc"
+        }
+      ]
+    }
+  },
+  "guide": {
+    "intro": "The Miami Grand Prix has been on the calendar since 2022, held at a temporary circuit built around Hard Rock Stadium in Miami Gardens. Four races in, it's already got a reputation for drama \u2014 lap 1 incidents, safety car timing swings, and Lando Norris finally ending his win drought here in 2024.",
+    "timeline": [
+      {
+        "day": "Friday",
+        "dot_class": "gray",
+        "session": "Free Practice 1",
+        "time": "1 hour \u00b7 only practice session this weekend",
+        "desc": "Teams use this to set up the car. Because Miami is a sprint weekend, there's only one practice session \u2014 very little time to dial things in."
+      },
+      {
+        "day": "",
+        "dot_class": "orange",
+        "session": "Sprint Qualifying",
+        "time": "SQ1 \u00b7 SQ2 \u00b7 SQ3 \u00b7 sets the grid for the Sprint",
+        "desc": "Three knockout rounds, just like regular qualifying but shorter. The fastest driver in SQ3 starts the sprint from pole position."
+      },
+      {
+        "day": "Saturday",
+        "dot_class": "orange",
+        "session": "Sprint Race",
+        "time": "19 laps \u00b7 about 30 minutes \u00b7 no mandatory pit stops",
+        "desc": "A shorter race with half-points on offer. No strategy complexity \u2014 drivers just race. A great appetiser for Sunday."
+      },
+      {
+        "day": "",
+        "dot_class": "",
+        "session": "Qualifying",
+        "time": "Q1 (18 min) \u00b7 Q2 (15 min) \u00b7 Q3 (12 min)",
+        "desc": "Sets the grid for Sunday's Grand Prix. Three knockout rounds \u2014 slowest drivers eliminated each time. The fastest lap in Q3 earns pole position."
+      },
+      {
+        "day": "Sunday",
+        "dot_class": "",
+        "session": "Grand Prix",
+        "time": "57 laps \u00b7 ~90 minutes \u00b7 this is the one that counts",
+        "desc": "The main event. Full championship points, real strategy, and where the season story gets written. Drivers must use at least two different tyre compounds during the race."
+      }
+    ],
+    "rules": [
+      {
+        "icon": "\ud83d\udfe2",
+        "title": "DRS \u2014 the overtaking boost",
+        "body": "If a driver is within one second of the car ahead, they can open a flap on their rear wing to cut drag and gain straight-line speed. Miami has three DRS zones. It makes overtaking more likely but doesn't guarantee it \u2014 the driver behind still has to commit to the move."
+      },
+      {
+        "icon": "\ud83d\udfe1",
+        "title": "Safety car and VSC",
+        "body": "When there's an incident, a Safety Car comes out and everyone must slow down and queue behind it \u2014 no overtaking. A Virtual Safety Car means drivers slow to a set speed but stay spread out. Both create pit stop opportunities that can completely shuffle the race order."
+      },
+      {
+        "icon": "\ud83d\udd34",
+        "title": "Pit stops and tyres",
+        "body": "Every driver must use at least two different tyre compounds. A pit stop takes about 2\u20133 seconds but costs roughly 20 seconds of track position. The timing of a stop \u2014 especially reacting to a safety car \u2014 is often where races are won or lost."
+      },
+      {
+        "icon": "\u26ab",
+        "title": "Penalties and track limits",
+        "body": "Drivers must keep all four wheels inside the white lines. Go outside and gain an advantage? Lap time deleted in qualifying, or a time penalty in the race. Other penalties (5s, 10s) are given for unsafe driving, collisions, and pit lane speeding."
+      }
+    ],
+    "timing": {
+      "rows": [
+        {
+          "pos": "P1",
+          "color": "#ff8000",
+          "driver": "O. Piastri",
+          "team": "McLaren",
+          "tyre_class": "tc-m",
+          "tyre_code": "M",
+          "gap": "LEADER"
+        },
+        {
+          "pos": "P2",
+          "color": "#ff8000",
+          "driver": "L. Norris",
+          "team": "McLaren",
+          "tyre_class": "tc-m",
+          "tyre_code": "M",
+          "gap": "+4.6s \u2460"
+        },
+        {
+          "pos": "P3",
+          "color": "#27f4d2",
+          "driver": "G. Russell",
+          "team": "Mercedes",
+          "tyre_class": "tc-h",
+          "tyre_code": "H",
+          "gap": "+37.6s \u2461"
+        },
+        {
+          "pos": "P4",
+          "color": "#3671c6",
+          "driver": "M. Verstappen",
+          "team": "Red Bull",
+          "tyre_class": "tc-s",
+          "tyre_code": "S",
+          "gap": "+42.1s \u2462"
+        }
+      ],
+      "annotations": [
+        {
+          "marker": "\u2460",
+          "text": "Gap to the leader \u2014 Norris is 4.6 seconds behind Piastri."
+        },
+        {
+          "marker": "\u2461",
+          "text": "The tyre letter shows the current compound \u2014 M = Medium, H = Hard, S = Soft. Russell is on the harder, longer-lasting tyre."
+        },
+        {
+          "marker": "\u2462",
+          "text": "Verstappen is on softs \u2014 likely a different strategy, planning to push hard in the final stint."
+        }
+      ]
+    },
+    "watchfor": [
+      {
+        "badge": "Turn 1",
+        "badge_bg": "#fde8eb",
+        "badge_color": "#c0001f",
+        "title": "Lap 1 chaos at Turn 1",
+        "body": "The long pit straight funnels 20 cars into a tight right-hander. Miami has had a first-lap incident every single year \u2014 in 2025, Verstappen and Norris collided here. Watch who makes up positions and who loses them in the first few corners."
+      },
+      {
+        "badge": "Strategy",
+        "badge_bg": "#fff8e1",
+        "badge_color": "#b45309",
+        "title": "The safety car timing game",
+        "body": "Every Miami GP has had a safety car or VSC. When it comes out, teams scramble to pit. Whoever times it best gains massive track position. In 2024, Norris pitted under the safety car and went from losing to winning in a single stop."
+      },
+      {
+        "badge": "Pole",
+        "badge_bg": "#e8f5e8",
+        "badge_color": "#2e7d32",
+        "title": "Pole position doesn't win here",
+        "body": "In all four Miami GPs, the pole sitter has never won the race. The winner has come from P3 or further back every time. So if your favourite qualifies on pole, don't get too excited just yet."
+      },
+      {
+        "badge": "Turn 11",
+        "badge_bg": "#e8f0fc",
+        "badge_color": "#1a56b0",
+        "title": "Turn 11 \u2014 best overtaking spot",
+        "body": "After a long DRS straight, cars brake hard for a tight left-hander. This is where most proper overtakes happen mid-race. If someone is hunting the car ahead, watch for the move here."
+      },
+      {
+        "badge": "Heat",
+        "badge_bg": "#fde8eb",
+        "badge_color": "#c0001f",
+        "title": "Tyre temperature is everything",
+        "body": "Track temps can hit 131\u00b0F in Miami. Drivers who push too hard early will see their tyres overheat and lose performance fast. Managing pace while staying close enough to attack is the skill to watch."
+      },
+      {
+        "badge": "T14\u201315",
+        "badge_bg": "#f0ede8",
+        "badge_color": "#555",
+        "title": "The chicane everyone hates",
+        "body": "Turns 14 and 15 are a narrow, awkward chicane that goes uphill then drops away. Drivers consistently brush the walls here. Even a small mistake loses significant time \u2014 a great place to watch for errors under pressure."
+      }
+    ]
+  },
+  "dashboard": {
+    "sessions": [
+      {
+        "id": "fp1",
+        "label": "FP1",
+        "sprint": false
+      },
+      {
+        "id": "sq",
+        "label": "Sprint Quali",
+        "sprint": true
+      },
+      {
+        "id": "sprint",
+        "label": "Sprint",
+        "sprint": true
+      },
+      {
+        "id": "q1",
+        "label": "Q1",
+        "sprint": false
+      },
+      {
+        "id": "q2",
+        "label": "Q2",
+        "sprint": false
+      },
+      {
+        "id": "q3",
+        "label": "Q3",
+        "sprint": false
+      },
+      {
+        "id": "race",
+        "label": "Grand Prix",
+        "sprint": false
+      }
+    ],
+    "data": {
+      "fp1": {
+        "sprint_accent": false,
+        "historical": {
+          "record": {
+            "label": "FP1 best (historical)",
+            "time": "1:27.128",
+            "driver": "Oscar Piastri",
+            "detail": "McLaren \u00b7 Mercedes \u00b7 2025"
+          },
+          "stats": [
+            {
+              "label": "Only practice",
+              "value": "1hr",
+              "sub": "Sprint weekend = no FP2/FP3",
+              "cls": ""
+            },
+            {
+              "label": "Track evolution",
+              "value": "High",
+              "sub": "Grip builds lap by lap",
+              "cls": "green"
+            },
+            {
+              "label": "2025 FP1 topper",
+              "value": "PIA",
+              "sub": "Piastri \u00b7 1:27.128",
+              "cls": ""
+            },
+            {
+              "label": "Red flag 2025",
+              "value": "Yes",
+              "sub": "Bearman hit wall at T12",
+              "cls": ""
+            }
+          ],
+          "ammo": [
+            {
+              "title": "One shot to set up the car.",
+              "body": "Miami is a sprint weekend \u2014 there's only one practice session all weekend. Teams have one hour to dial in the setup before qualifying."
+            },
+            {
+              "title": "The track evolves fast.",
+              "body": "The Miami surface was resurfaced in 2023 and is very smooth. Grip builds dramatically as rubber goes down \u2014 early laps are always slower."
+            },
+            {
+              "title": "Red flags are common here.",
+              "body": "In 2025, Bearman hit the wall at T12 in the closing stages. There were incidents in FP sessions in 2022 and 2023 too."
+            }
+          ],
+          "alerts": [
+            {
+              "type": "blue",
+              "icon": "\ud83d\udccb",
+              "title": "Setup baseline only",
+              "body": "FP1 times mean almost nothing. Teams run different fuel loads, programmes and tyre compounds. Watch for long run pace, not lap times."
+            },
+            {
+              "type": "amber",
+              "icon": "\ud83c\udf21\ufe0f",
+              "title": "Track temp above 120\u00b0F by noon",
+              "body": "Florida heat is brutal in the afternoon. Teams use FP1 to understand how tyres behave in the heat before sprint qualifying."
+            },
+            {
+              "type": "blue",
+              "icon": "\ud83d\udccd",
+              "title": "Watch for red flags",
+              "body": "Incident-prone session historically. A red flag costs teams valuable setup time they can't get back on a sprint weekend."
+            }
+          ]
+        },
+        "result_2026": {
+          "content": "FP1 2026 results \u2014 to be filled in after the session."
+        }
+      },
+      "sq": {
+        "sprint_accent": true,
+        "historical": {
+          "record": {
+            "label": "SQ pole record (all-time)",
+            "time": "1:26.482",
+            "driver": "Kimi Antonelli",
+            "detail": "Mercedes \u00b7 2025 \u00b7 18 years old \u00b7 First ever sprint pole"
+          },
+          "stats": [
+            {
+              "label": "SQ format",
+              "value": "SQ1\u20133",
+              "sub": "12 min \u00b7 10 min \u00b7 8 min",
+              "cls": ""
+            },
+            {
+              "label": "Pole \u2192 sprint win?",
+              "value": "1/2",
+              "sub": "VER won from pole in 2024 only",
+              "cls": ""
+            },
+            {
+              "label": "Youngest SQ pole",
+              "value": "18",
+              "sub": "Antonelli \u00b7 2025",
+              "cls": "orange"
+            },
+            {
+              "label": "Mercedes SQ2 2024",
+              "value": "Out",
+              "sub": "Both cars eliminated in SQ2",
+              "cls": ""
+            }
+          ],
+          "ammo": [
+            {
+              "title": "Norris topped SQ1 and SQ2 in 2024 \u2014 then finished 9th.",
+              "body": "He had the fastest SQ2 time ever set, then switched to softs for SQ3 and completely lost pace. One of the great quali collapses."
+            },
+            {
+              "title": "Antonelli stunned everyone in 2025.",
+              "body": "At 18 years old, Kimi Antonelli took his first ever sprint pole in 2025, beating Piastri by 0.045s."
+            },
+            {
+              "title": "SQ sets the sprint grid only.",
+              "body": "This has nothing to do with Sunday's race. The sprint and the grand prix have completely separate qualifying sessions."
+            }
+          ],
+          "alerts": [
+            {
+              "type": "red",
+              "icon": "\u26a1",
+              "title": "SQ2 is the elimination round to watch",
+              "body": "The biggest upsets happen in SQ2 \u2014 big teams sometimes gamble and get caught out."
+            },
+            {
+              "type": "amber",
+              "icon": "\ud83c\udf21\ufe0f",
+              "title": "Compound choice is free",
+              "body": "Unlike race quali, drivers can use any tyre in any SQ segment. Strategy choices here are unpredictable."
+            },
+            {
+              "type": "blue",
+              "icon": "\ud83d\udccd",
+              "title": "SQ3 out-lap tyre temperature",
+              "body": "Whoever nails tyre prep on the out-lap in SQ3 wins sprint pole. Undercooked tyres kill the lap."
+            }
+          ]
+        },
+        "result_2026": {
+          "content": "Sprint Qualifying 2026 results \u2014 to be filled in after the session."
+        }
+      },
+      "sprint": {
+        "sprint_accent": true,
+        "historical": {
+          "record": {
+            "label": "Sprint winner \u2014 2025",
+            "time": "2025",
+            "driver": "Lando Norris",
+            "detail": "McLaren \u00b7 Mercedes \u00b7 Won under Safety Car \u00b7 Wet\u2013dry chaos"
+          },
+          "stats": [
+            {
+              "label": "Sprint laps",
+              "value": "19",
+              "sub": "~30 minutes \u00b7 half points",
+              "cls": ""
+            },
+            {
+              "label": "SC every sprint",
+              "value": "2/2",
+              "sub": "Both Miami sprints had one",
+              "cls": "orange"
+            },
+            {
+              "label": "2024 winner",
+              "value": "VER",
+              "sub": "Led every lap from pole",
+              "cls": ""
+            },
+            {
+              "label": "2025 winner",
+              "value": "NOR",
+              "sub": "Won under safety car",
+              "cls": ""
+            }
+          ],
+          "ammo": [
+            {
+              "title": "Every Miami sprint has had a safety car.",
+              "body": "In 2024, a collision caused the SC. In 2025, Alonso and Lawson collided mid-race. When the SC comes out, pit timing decides the winner."
+            },
+            {
+              "title": "Verstappen was penalised in 2025.",
+              "body": "He got a 10-second penalty for an unsafe pit release that sent him into Antonelli's Mercedes. Cost him a podium finish."
+            },
+            {
+              "title": "No mandatory pit stops in the sprint.",
+              "body": "Unlike the main race, there's no requirement to change tyres. Teams just race for 19 laps."
+            }
+          ],
+          "alerts": [
+            {
+              "type": "red",
+              "icon": "\u26a1",
+              "title": "Safety car almost certain",
+              "body": "Both Miami sprints have had a SC. When it comes, whoever pits immediately almost always gains positions."
+            },
+            {
+              "type": "amber",
+              "icon": "\ud83c\udf21\ufe0f",
+              "title": "Only 19 laps \u2014 no recovery time",
+              "body": "A bad start or early mistake is almost unrecoverable. Every corner from lap 1 matters."
+            },
+            {
+              "type": "blue",
+              "icon": "\ud83d\udccd",
+              "title": "Half points only",
+              "body": "P1\u2013P8 score half the normal points. It matters but Sunday's race is worth far more."
+            }
+          ]
+        },
+        "result_2026": {
+          "content": "Sprint Race 2026 results \u2014 to be filled in after the session."
+        }
+      },
+      "q1": {
+        "sprint_accent": false,
+        "historical": {
+          "record": {
+            "label": "Best Q1 time (all-time)",
+            "time": "1:26.870",
+            "driver": "Max Verstappen",
+            "detail": "Red Bull \u00b7 Honda RBPT \u00b7 2025"
+          },
+          "stats": [
+            {
+              "label": "Session length",
+              "value": "18",
+              "sub": "minutes \u00b7 bottom 5 eliminated",
+              "cls": ""
+            },
+            {
+              "label": "Big name Q1 exit",
+              "value": "Every",
+              "sub": "year a contender gets caught",
+              "cls": "red"
+            },
+            {
+              "label": "2025 Q1 exits",
+              "value": "ALO",
+              "sub": "HUL GAS STR BEA also out",
+              "cls": ""
+            },
+            {
+              "label": "Track limits zone",
+              "value": "T2",
+              "sub": "and T14\u201315 most deletions",
+              "cls": ""
+            }
+          ],
+          "ammo": [
+            {
+              "title": "Championship leaders have been knocked out in Q1 here.",
+              "body": "Miami has a reputation for catching out big names in Q1 \u2014 wall damage from the sprint, tyre prep issues, and traffic all play a role."
+            },
+            {
+              "title": "Track limits can erase your best lap.",
+              "body": "At T2 and the T14\u201315 chicane, cars go just millimetres outside the white lines. Lap deleted, time gone, session over."
+            },
+            {
+              "title": "Alonso's car was rebuilt overnight in 2025.",
+              "body": "He crashed hard in the sprint. Aston Martin rebuilt the car in time for qualifying. He still went out in Q1."
+            }
+          ],
+          "alerts": [
+            {
+              "type": "red",
+              "icon": "\u26a1",
+              "title": "Watch for track limits deletions",
+              "body": "T2 and T14\u201315 are the main offenders. A deleted lap in the final two minutes can end a session."
+            },
+            {
+              "type": "amber",
+              "icon": "\ud83c\udf21\ufe0f",
+              "title": "Track evolution is rapid",
+              "body": "The track rubbers in fast. Late runs are almost always faster \u2014 going out early in Q1 is a gamble."
+            },
+            {
+              "type": "blue",
+              "icon": "\ud83d\udccd",
+              "title": "Who gets eliminated?",
+              "body": "Bottom 5 go home. Watch P15 to P18 \u2014 often split by less than a tenth."
+            }
+          ]
+        },
+        "result_2026": {
+          "content": "Q1 2026 results \u2014 to be filled in after the session."
+        }
+      },
+      "q2": {
+        "sprint_accent": false,
+        "historical": {
+          "record": {
+            "label": "All-time Miami track record",
+            "time": "1:26.814",
+            "driver": "Max Verstappen",
+            "detail": "Red Bull \u00b7 Honda RBPT \u00b7 Q2 \u00b7 2023 \u00b7 Fastest ever lap at Miami"
+          },
+          "stats": [
+            {
+              "label": "All-time record",
+              "value": "1:26.814",
+              "sub": "Set in Q2 \u2014 not even in Q3",
+              "cls": "red"
+            },
+            {
+              "label": "Session length",
+              "value": "15",
+              "sub": "minutes \u00b7 bottom 5 eliminated",
+              "cls": ""
+            },
+            {
+              "label": "Hamilton 2025",
+              "value": "P12",
+              "sub": "Out in Q2 \u00b7 0.039s off Q3",
+              "cls": ""
+            },
+            {
+              "label": "Mercedes 2024",
+              "value": "Out",
+              "sub": "Both cars eliminated in Q2",
+              "cls": ""
+            }
+          ],
+          "ammo": [
+            {
+              "title": "The fastest lap ever at Miami was set in Q2, not Q3.",
+              "body": "Verstappen's 1:26.814 in 2023 Q2 is quicker than any pole lap here. He had a mechanical in Q3 so never improved on it."
+            },
+            {
+              "title": "Hamilton's worst session of 2025.",
+              "body": "Eliminated in Q2 for the first time all season. He lost 0.016s to Verstappen in Turn 2 alone."
+            },
+            {
+              "title": "Q2 tyre choice decides race strategy.",
+              "body": "The tyre a driver uses to set their Q2 time is often the one they must start the race on. Strategic choices happen right here."
+            }
+          ],
+          "alerts": [
+            {
+              "type": "red",
+              "icon": "\u26a1",
+              "title": "Q2 tyre = race start tyre",
+              "body": "Teams choosing between medium and soft for their Q2 time are also choosing their race strategy. Watch which compound each driver uses."
+            },
+            {
+              "type": "amber",
+              "icon": "\ud83c\udf21\ufe0f",
+              "title": "Track temp still above 120\u00b0F",
+              "body": "Thermal degradation is already a factor even on a single flying lap. Managing tyre temperature across the out-lap is a skill."
+            },
+            {
+              "type": "blue",
+              "icon": "\ud83d\udccd",
+              "title": "The P10 fight is everything",
+              "body": "P10\u2013P16 are often separated by hundredths. One will be shocked to go through; one will be shocked to go out."
+            }
+          ]
+        },
+        "result_2026": {
+          "content": "Q2 2026 results \u2014 to be filled in after the session."
+        }
+      },
+      "q3": {
+        "sprint_accent": false,
+        "historical": {
+          "record": {
+            "label": "Pole position record",
+            "time": "1:26.204",
+            "driver": "Max Verstappen",
+            "detail": "Red Bull \u00b7 Honda RBPT \u00b7 2025 \u00b7 0.065s ahead of Norris"
+          },
+          "stats": [
+            {
+              "label": "Pole won the race?",
+              "value": "Never",
+              "sub": "0 for 4 \u2014 every pole finished P2",
+              "cls": "red"
+            },
+            {
+              "label": "Verstappen poles",
+              "value": "3/4",
+              "sub": "2023 pole went to Sainz",
+              "cls": ""
+            },
+            {
+              "label": "Session length",
+              "value": "12",
+              "sub": "minutes \u00b7 top 10 shootout",
+              "cls": ""
+            },
+            {
+              "label": "Closest pole margin",
+              "value": "0.065s",
+              "sub": "VER over NOR \u00b7 2025",
+              "cls": ""
+            }
+          ],
+          "ammo": [
+            {
+              "title": "Pole position has never won the Miami Grand Prix.",
+              "body": "Four races. Four different pole sitters. Zero wins from pole. The race winner has always started from P3 or further back."
+            },
+            {
+              "title": "Verstappen owns qualifying here \u2014 and keeps losing the race.",
+              "body": "He has 3 of the 4 Miami poles and has never converted one into a win. Point this out loudly if he goes on pole."
+            },
+            {
+              "title": "Sainz stole the 2023 pole by accident.",
+              "body": "Verstappen set the all-time track record in Q2, then had a mechanical in Q3. Sainz inherited pole. He didn't win either."
+            }
+          ],
+          "alerts": [
+            {
+              "type": "red",
+              "icon": "\u26a1",
+              "title": "Final lap drama is guaranteed",
+              "body": "Q3 always comes down to the last flying lap. Track limits, mechanical failures, and traffic have all cost people pole here."
+            },
+            {
+              "type": "amber",
+              "icon": "\ud83c\udf21\ufe0f",
+              "title": "New softs on the final run",
+              "body": "Everyone saves a new set of softs for their final Q3 lap. The team that nails tyre prep temperature wins pole."
+            },
+            {
+              "type": "blue",
+              "icon": "\ud83d\udccd",
+              "title": "Pole is a consolation prize here",
+              "body": "When someone gets pole, you can confidently say they'll probably finish second. History is very clear on this."
+            }
+          ]
+        },
+        "result_2026": {
+          "content": "Q3 2026 results \u2014 to be filled in after the session."
+        }
+      },
+      "race": {
+        "sprint_accent": false,
+        "historical": {
+          "record": {
+            "label": "Official lap record",
+            "time": "1:29.708",
+            "driver": "Max Verstappen",
+            "detail": "Red Bull \u00b7 Honda RBPT \u00b7 2023 \u00b7 Lap 55 \u00b7 Set on fresh softs late in the race"
+          },
+          "stats": [
+            {
+              "label": "Pole won here?",
+              "value": "Never",
+              "sub": "0 from 4 \u2014 always P3 or back",
+              "cls": "red"
+            },
+            {
+              "label": "Safety car / VSC",
+              "value": "4/4",
+              "sub": "Every Miami GP had one",
+              "cls": "red"
+            },
+            {
+              "label": "Race laps",
+              "value": "57",
+              "sub": "308 km (191 mi) \u00b7 ~90 mins",
+              "cls": ""
+            },
+            {
+              "label": "Strategy",
+              "value": "1-stop",
+              "sub": "Every race \u2014 timing is everything",
+              "cls": ""
+            }
+          ],
+          "ammo": [
+            {
+              "title": "The pole sitter has never won. Not once.",
+              "body": "Four races. Four different pole sitters. All four finished second. The winner has always come from P3 or further back."
+            },
+            {
+              "title": "The safety car decides the race.",
+              "body": "Every single Miami GP has had a safety car or VSC. In 2024, it turned Norris from third place into race winner in one pit stop."
+            },
+            {
+              "title": "Verstappen won from ninth.",
+              "body": "In 2023, he started P9, worked through the field, and won. He then set the lap record on lap 55 on fresh softs \u2014 a full second faster than anyone else."
+            },
+            {
+              "title": "It's always a one-stop race.",
+              "body": "All four Miami GPs were decided by a medium\u2013hard one-stop strategy. It's not about how many stops \u2014 it's about who times theirs best."
+            }
+          ],
+          "alerts": [
+            {
+              "type": "red",
+              "icon": "\u26a1",
+              "title": "Turn 1, Lap 1 \u2014 watch carefully",
+              "body": "Every Miami race has had a Turn 1 incident. 20 cars into one tight right-hander. Careers have been damaged in seconds here."
+            },
+            {
+              "type": "amber",
+              "icon": "\ud83c\udf21\ufe0f",
+              "title": "Safety car window: laps 15\u201335",
+              "body": "Both full SC periods in Miami history fell in this window. When it comes out, whoever pits immediately almost always gains positions."
+            },
+            {
+              "type": "blue",
+              "icon": "\ud83d\udccd",
+              "title": "Tyre cliff is real",
+              "body": "Drivers who pushed too hard in the first stint will visibly slow down. Watch the gap charts change between laps 20\u201330."
+            }
+          ]
+        },
+        "result_2026": {
+          "content": "Grand Prix 2026 results \u2014 to be filled in after the race."
+        }
+      }
+    },
+    "schedule": {
+      "timezone": "America/New_York",
+      "note": "Fill in actual 2026 Miami GP session times. Use ISO 8601 format with offset e.g. 2026-05-08T13:30:00-04:00",
+      "sessions": [
+        {
+          "id": "fp1",
+          "label": "Free Practice 1",
+          "start": "2026-05-08T13:30:00-04:00",
+          "duration_mins": 60
+        },
+        {
+          "id": "sq",
+          "label": "Sprint Qualifying",
+          "start": "2026-05-08T17:30:00-04:00",
+          "duration_mins": 45
+        },
+        {
+          "id": "sprint",
+          "label": "Sprint Race",
+          "start": "2026-05-09T12:00:00-04:00",
+          "duration_mins": 35
+        },
+        {
+          "id": "q1",
+          "label": "Qualifying 1",
+          "start": "2026-05-09T16:00:00-04:00",
+          "duration_mins": 18
+        },
+        {
+          "id": "q2",
+          "label": "Qualifying 2",
+          "start": "2026-05-09T16:23:00-04:00",
+          "duration_mins": 15
+        },
+        {
+          "id": "q3",
+          "label": "Qualifying 3",
+          "start": "2026-05-09T16:43:00-04:00",
+          "duration_mins": 12
+        },
+        {
+          "id": "race",
+          "label": "Grand Prix",
+          "start": "2026-05-10T16:00:00-04:00",
+          "duration_mins": 120
+        }
+      ]
+    }
+  }
+}
