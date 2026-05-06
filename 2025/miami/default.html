@@ -1377,12 +1377,12 @@ document.addEventListener('click', e => {
 });
 
 // ─── Load data ─────────────────────────────────────────────
-fetch('miami.json')
+fetch('miami_2026.json')
   .then(r => r.json())
   .then(render)
   .catch(err => {
     document.body.innerHTML = `<div style="padding:40px;font-family:monospace;color:#e8002d;">
-      <strong>Could not load miami_gp.json</strong><br><br>
+      <strong>Could not load miami_2026.json</strong><br><br>
       Make sure both files are in the same folder and you're opening via a local server<br>
       (e.g. <code>python3 -m http.server</code>), not directly from the filesystem.
       <br><br>Error: ${err.message}
